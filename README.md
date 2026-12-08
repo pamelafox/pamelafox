@@ -77,7 +77,7 @@ See [agentskills.io](https://agentskills.io/) if you're new to skills.
 
 ## MCP related samples
 
-* [python-mcp-workshop/](https://github.com/pamelafox/python-mcp-workshop/): 3 hour workshop connecting GitHub Copilot and Claude Code to MCP and skills
+* [python-mcp-workshop](https://github.com/pamelafox/python-mcp-workshop/): 3 hour workshop connecting GitHub Copilot and Claude Code to MCP and skills
 * [github-copilot-mcp-skills-workshop](https://github.com/pamelafox/github-copilot-mcp-skills-workshop): 2 hour workshop connecting GitHub Copilot to MCP and skills
 * [pycon2026-mcp-tutorial](https://github.com/pamelafox/pycon2026-mcp-tutorial): A tutorial for connecting agents to MCP servers, then building a FastMCP server with tools, elicitations, apps, and KeyCloak auth.
 * [mcp-for-postgres-db-demo](https://github.com/pamelafox/mcp-for-postgres-db-demo/): FastMCP servers to query a PostgreSQL database, showing different approaches to protecting the database.
