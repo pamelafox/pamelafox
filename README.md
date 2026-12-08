@@ -7,9 +7,6 @@ I'm Pamela Fox, a Cloud Advocate in Python at Microsoft. 🐍 ☁️
 | Event | Location | Date |
 |---|---|---|
 | [Python + AI Weekly Office Hours](https://aka.ms/pythonai/oh/links) | Online (Foundry Discord) | Weekly, Tuesdays @ 11 AM PT |
-| [Microsoft Ignite](https://ignite.microsoft.com/en-US/speakers/177730559163ignite27-1756137289765001yN8u?source=/sessions) | San Francisco | November 17-20 |
-| [FastMCP meetup](https://luma.com/fastmcp-meetup-dec26) | San Francisco | Dec 2 |
-| [PyLadies Con](https://2026.conference.pyladies.com/) | Online | Dec 5-7 | 
 | [Frontier Tour](https://aitour.microsoft.com/flow/microsoft/seattle27/citylanding/page/cityhome) | Seattle | Dec 9 |
 
 ## Agent skills
@@ -80,6 +77,7 @@ See [agentskills.io](https://agentskills.io/) if you're new to skills.
 
 ## MCP related samples
 
+* [python-mcp-workshop/](https://github.com/pamelafox/python-mcp-workshop/): 3 hour workshop connecting GitHub Copilot and Claude Code to MCP and skills
 * [github-copilot-mcp-skills-workshop](https://github.com/pamelafox/github-copilot-mcp-skills-workshop): 2 hour workshop connecting GitHub Copilot to MCP and skills
 * [pycon2026-mcp-tutorial](https://github.com/pamelafox/pycon2026-mcp-tutorial): A tutorial for connecting agents to MCP servers, then building a FastMCP server with tools, elicitations, apps, and KeyCloak auth.
 * [mcp-for-postgres-db-demo](https://github.com/pamelafox/mcp-for-postgres-db-demo/): FastMCP servers to query a PostgreSQL database, showing different approaches to protecting the database.
