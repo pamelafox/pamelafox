@@ -8,6 +8,7 @@ I'm Pamela Fox, a Cloud Advocate in Python at Microsoft. 🐍 ☁️
 |---|---|---|
 | [Python + AI Weekly Office Hours](https://aka.ms/pythonai/oh/links) | Online (Foundry Discord) | Weekly, Tuesdays @ 11 AM PT |
 | [Frontier Tour](https://aitour.microsoft.com/flow/microsoft/seattle27/citylanding/page/cityhome) | Seattle | Dec 9 |
+| [MCP Connect SF](https://luma.com/mcp-connect-sf) | SF | Jan 19 |
 
 ## Agent skills
 
